@@ -1,5 +1,5 @@
 resource "aws_security_group" "demo_sg" {
-    name = locals.sg_tags
+    name = local.sg_tags
     description = "this security allows few ports"
 
     egress {
@@ -20,6 +20,6 @@ resource "aws_security_group" "demo_sg" {
     }
 
     tags = {
-        Name = locals.sg_tags
+        Name = local.sg_tags
     }
 }
